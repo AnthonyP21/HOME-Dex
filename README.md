@@ -2,8 +2,8 @@
 
 Pokémon-Elément-Sh -> <a href="https://www.pokemon-element-sh.fr/profil/karyno21" target="_blank">Karyno21</a>
 
-↓ Dernière Update le 18/12/2026 à 11h42 ↓
-### Dex 1-9G [316/1001] +55
+↓ Dernière Update le 18/12/2026 à 15h26 ↓
+### Dex 1-9G [317/1001] +56
 
 | Gen | Prog | Notes |
 |:--:|:--:|---|
@@ -11,7 +11,7 @@ Pokémon-Elément-Sh -> <a href="https://www.pokemon-element-sh.fr/profil/karyno
 |2G|38/100|+6 : Celebi, Raikou, Entei, Suicune, Lugia & Ho-Oh|
 |3G|30/135|+8 : Spinda, Regirock, Regice, Registeel, Latias, Latios, Kyogre, Groudon & Jirachi|
 |4G|28/107|+8 : Créhelf, Créfollet, Créfadet, Dialga, Palkia, Heatran, Regigigas, Giratina (Remplace une distibution) & Cresselia|
-|5G|39/155|+11 : Genesect (JP Event), Venipatte, Scobolide, Cobaltium, Terrakium, Viridium, Boréas, Fulguris, Reshiram, Zekrom & Démétéros|
+|5G|40/155|+12 : Genesect (JP Event), Venipatte, Scobolide, Cobaltium, Terrakium, Viridium, Boréas, Fulguris, Reshiram, Zekrom, Démétéros & Kyurem|
 |6G|30/71|+8 : Amagara, Dragmara, Ptyranidur, Volcanion (HOME), Diancie (JP Event), Lépidonille, Pérégrain & Prismillon (Floraison)|
 |7G|20/84|+4 : Type:0, Silvallié, Mandrillon & Sovkipou|
 |8G|34/90|+1 : Crèmy|
@@ -26,7 +26,7 @@ Pokémon-Elément-Sh -> <a href="https://www.pokemon-element-sh.fr/profil/karyno
 |Hisui|17/17|Complété|
 |Paldea|4/4|Complété|
 
-### Total [374/1059] +55
+### Total [375/1059] +56
 
 <details>
   <summary>Bonus - Motif de Prismillon [19/19] +19</summary>
